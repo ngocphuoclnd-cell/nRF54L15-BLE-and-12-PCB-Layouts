@@ -1,0 +1,72 @@
+Protel Design System Design Rule Check
+PCB File : D:\Altium26\12Layout_PCB\DC-DC Buck Converter Board\DC-DC Buck Converter Board.PcbDoc
+Date     : 11/28/2026
+Time     : 10:30:34 AM
+
+Processing Rule : Clearance Constraint (Gap=9.842mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=15.748mil) (Max=78.74mil) (Preferred=59.055mil) (InNet('VIN'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=11.811mil) (Max=118.11mil) (Preferred=59.055mil) (InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=11.811mil) (Max=59.055mil) (Preferred=39.37mil) (InNet('SW'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=15.748mil) (Max=118.11mil) (Preferred=78.74mil) (InNet('VOUT_5V'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=11.811mil) (Preferred=9.842mil) (InNet('FB'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=19.685mil) (Preferred=9.842mil) (InNet('EN') Or InNet('COMP') Or InNet('FREQ') Or InNet('BST') Or InNet('NetC3_2') Or InNet('NetD2_1'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=118.11mil) (Preferred=9.842mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=5mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=3mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (OnTopLayer Or OnBottomLayer Or OnMultiLayer)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:00

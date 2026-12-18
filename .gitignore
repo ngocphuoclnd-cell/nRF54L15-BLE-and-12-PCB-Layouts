@@ -1,0 +1,13 @@
+# Altium Designer backups, previews, and temporary files
+History/
+__Previews/
+*.~*
+*.PcbDoc.htm
+*.SchDoc.htm
+*.PrjPcb.htm
+*.tmp
+*.bak
+*.lock
+~$*
+.DS_Store
+Thumbs.db

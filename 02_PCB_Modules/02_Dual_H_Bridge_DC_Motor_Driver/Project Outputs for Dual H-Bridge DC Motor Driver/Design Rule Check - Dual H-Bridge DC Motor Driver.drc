@@ -1,0 +1,75 @@
+Protel Design System Design Rule Check
+PCB File : D:\Altium26\12Layout_PCB\Dual H-Bridge DC Motor Driver\Dual H-Bridge DC Motor Driver.PcbDoc
+Date     : 11/28/2026
+Time     : 1:34:22 AM
+
+Processing Rule : Clearance Constraint (Gap=5.906mil) (InComponent('U1')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=Yes) (IsPad and InComponent('U1')),(IsVia and InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=78.74mil) (Preferred=9.843mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.874mil) (Max=39.37mil) (Preferred=23.622mil) (InNetClass('SENSE'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=9.843mil) (Max=59.055mil) (Preferred=39.37mil) (InNetClass('MOTOR'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=9.843mil) (Max=78.74mil) (Preferred=59.055mil) (InNet('VM'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=15.748mil) (Preferred=9.843mil) (InNetClass('SIGNAL'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=9.843mil) (Max=78.74mil) (Preferred=39.37mil) (InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=10mil) (Max=150mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=3.937mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=3.937mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (OnTopLayer or OnBottomLayer or OnMultiLayer)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:00

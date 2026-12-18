@@ -1,0 +1,94 @@
+Protel Design System Design Rule Check
+PCB File : D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc
+Date     : 11/27/2026
+Time     : 11:12:24 PM
+
+Processing Rule : Clearance Constraint (Gap=4.724mil) (InComponent('U1')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=5mil) (InComponent('J1')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=5.906mil) (InNetClass('ETH_DIFF')),(InNetClass('ETH_DIFF'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=3.937mil) (Max=9.843mil) (Preferred=5.906mil) (InNetClass('CRYSTAL'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=3.937mil) (Max=15.748mil) (Preferred=7.874mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=3.937mil) (Max=15.748mil) (Preferred=7.874mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=39.37mil) (Preferred=23.622mil) (InNetClass('POWER_3V3'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.874mil) (Max=47.244mil) (Preferred=31.496mil) (InNetClass('POWER_5V'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=9.843mil) (Preferred=7.48mil) (InNetClass('ETH_DIFF'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=47.244mil) (Preferred=15.748mil) (InNetClass('GND_NETS'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=15.748mil) (Preferred=9.843mil) (InNetClass('SPI_BUS'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=31.496mil) (Preferred=15.748mil) (InNetClass('POWER_1V8'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=8mil) (Max=160mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=3mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=4mil) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (2.677mil < 4mil) Between Pad J1-6(370.083mil,1370.233mil) on Top Layer And Track (322.13mil,1332.32mil)(322.13mil,1427.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.677mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.48mil < 4mil) Between Pad J1-6(370.083mil,1370.233mil) on Top Layer And Track (322.13mil,1332.32mil)(422.13mil,1332.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.48mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (1.811mil < 4mil) Between Pad J1-7(334.65mil,1470.47mil) on Top Layer And Track (322.13mil,1332.32mil)(322.13mil,1427.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.811mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.795mil < 4mil) Between Pad J1-7(334.65mil,1470.47mil) on Top Layer And Track (322.13mil,1514.603mil)(322.13mil,1557.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.795mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.323mil < 4mil) Between Pad J1-8(614.177mil,1370.076mil) on Top Layer And Track (562.13mil,1332.32mil)(662.13mil,1332.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.323mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.677mil < 4mil) Between Pad J1-8(614.177mil,1370.076mil) on Top Layer And Track (662.13mil,1332.32mil)(662.13mil,1423.934mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.677mil]
+   Violation between Silk To Solder Mask Clearance Constraint: (2.795mil < 4mil) Between Pad J1-9(649.61mil,1470.47mil) on Top Layer And Track (662.13mil,1514.603mil)(662.13mil,1557.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.795mil]
+Rule Violations :7
+
+Processing Rule : Silk to Silk (Clearance=3mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (Not (InComponent('J1') Or InComponent('J2')))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 7
+Waived Violations : 0
+Time Elapsed        : 00:00:00

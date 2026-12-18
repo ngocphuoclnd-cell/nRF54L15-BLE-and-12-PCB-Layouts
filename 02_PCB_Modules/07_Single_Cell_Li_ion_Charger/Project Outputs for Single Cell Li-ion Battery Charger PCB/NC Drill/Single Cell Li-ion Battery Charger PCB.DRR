@@ -1,0 +1,15 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Single Cell Li-ion Battery Charger PCB.PcbDoc   11/26/2026  4:58:43 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : Single Cell Li-ion Battery Charger PCB.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             18        PTH        80.95mm (3.19inch)
+T2      1mm (39mil)                                               Round             2         PTH        2.54mm (0.10inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              20
+
+Total Processing Time (hh:mm:ss) : 00:00:00

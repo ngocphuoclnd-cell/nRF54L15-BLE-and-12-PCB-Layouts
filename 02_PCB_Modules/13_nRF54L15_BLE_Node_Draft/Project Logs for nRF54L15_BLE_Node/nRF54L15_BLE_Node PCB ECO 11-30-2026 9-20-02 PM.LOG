@@ -1,0 +1,260 @@
+Added Component: Designator=BT1(CR2032_SMD_20mm)
+Add component (AddParameter): Name = "Manufacturer"; Value = "MPD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "BS-7"; VariantName = "[No Variations]"
+Added Component: Designator=C1(SMD_0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL10A106KP8NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C2(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C3(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C4(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C5(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C6(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05A225MQ5NSNC"; VariantName = "[No Variations]"
+Added Component: Designator=C7(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B103KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C8(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B103KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C9(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05A225MQ5NSNC"; VariantName = "[No Variations]"
+Added Component: Designator=C10(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "GJM1555C1H1R5WB01D"; VariantName = "[No Variations]"
+Added Component: Designator=C11(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "GJM1555C1H2R0WB01D"; VariantName = "[No Variations]"
+Added Component: Designator=C12(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "GJM1555C1HR30WB01D"; VariantName = "[No Variations]"
+Added Component: Designator=C13(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "GJM1555C1H3R9WB01D"; VariantName = "[No Variations]"
+Added Component: Designator=C14(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C15(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C16(SMD_0805)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL21A476MQYNNNE"; VariantName = "[No Variations]"
+Added Component: Designator=C17(SMD_0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL10A106KP8NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C18(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "CL05B104KO5NNNC"; VariantName = "[No Variations]"
+Added Component: Designator=C_M1(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "DNP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "DNP"; VariantName = "[No Variations]"
+Added Component: Designator=C_M2(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "DNP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "DNP"; VariantName = "[No Variations]"
+Added Component: Designator=D1(LED_0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Everlight"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "19-217/GHC-YR1S2/3T"; VariantName = "[No Variations]"
+Added Component: Designator=E1(ANT_2450AT18B100_1206)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Johanson Technology"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "2450AT18B100"; VariantName = "[No Variations]"
+Added Component: Designator=FB1(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "BLM15PD121SN1D"; VariantName = "[No Variations]"
+Added Component: Designator=J1(HDR_2x5_1.27mm)
+Add component (AddParameter): Name = "Manufacturer"; Value = "CNC Tech"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "3220-10-0300-00"; VariantName = "[No Variations]"
+Added Component: Designator=L1(SMD_0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "LQM18PN4R7MFRL"; VariantName = "[No Variations]"
+Added Component: Designator=L2(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "LQP15MN2N7B02D"; VariantName = "[No Variations]"
+Added Component: Designator=L3(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "LQP15MN3N5B02D"; VariantName = "[No Variations]"
+Added Component: Designator=L4(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "LQP15MN3N5B02D"; VariantName = "[No Variations]"
+Added Component: Designator=L_M1(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "RC0402JR-070RL"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(SOT23_3P)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Diodes Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "DMG2305UX-7"; VariantName = "[No Variations]"
+Added Component: Designator=R1(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "RC0402FR-071KL"; VariantName = "[No Variations]"
+Added Component: Designator=R2(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "RC0402FR-074K7L"; VariantName = "[No Variations]"
+Added Component: Designator=R3(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "RC0402FR-074K7L"; VariantName = "[No Variations]"
+Added Component: Designator=R4(SMD_0402)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "RC0402FR-071KL"; VariantName = "[No Variations]"
+Added Component: Designator=SW1(SW_TACT_3x4mm)
+Add component (AddParameter): Name = "Manufacturer"; Value = "XKB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "TS-1187A-B-A-B"; VariantName = "[No Variations]"
+Added Component: Designator=U1(QFN48_6x6mm_P0.4mm_EP)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Nordic Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "nRF54L15-QFAA-R"; VariantName = "[No Variations]"
+Added Component: Designator=U2(LGA8_BME280_2.5x2.5mm)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Bosch Sensortec"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "BME280"; VariantName = "[No Variations]"
+Added Component: Designator=Y1(XTAL_2016_4P)
+Add component (AddParameter): Name = "Manufacturer"; Value = "ECS Inc"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "ECS-320-8-37B2-CKM-TR"; VariantName = "[No Variations]"
+Added Component: Designator=Y2(XTAL_3215_2P)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Abracon"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "ABS07-32.768KHZ-9-T"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=DCC Pin=L1-1
+Added Pin To Net: NetName=DCC Pin=U1-46
+Added Net: Name=DCC
+Added Pin To Net: NetName=DECA_RF Pin=C7-1
+Added Pin To Net: NetName=DECA_RF Pin=C8-1
+Added Pin To Net: NetName=DECA_RF Pin=C9-1
+Added Pin To Net: NetName=DECA_RF Pin=FB1-2
+Added Pin To Net: NetName=DECA_RF Pin=U1-33
+Added Pin To Net: NetName=DECA_RF Pin=U1-43
+Added Net: Name=DECA_RF
+Added Pin To Net: NetName=DECD Pin=C6-1
+Added Pin To Net: NetName=DECD Pin=FB1-1
+Added Pin To Net: NetName=DECD Pin=L1-2
+Added Pin To Net: NetName=DECD Pin=U1-45
+Added Net: Name=DECD
+Added Pin To Net: NetName=GND Pin=BT1-2
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-2
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C_M1-2
+Added Pin To Net: NetName=GND Pin=C_M2-2
+Added Pin To Net: NetName=GND Pin=D1-2
+Added Pin To Net: NetName=GND Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=J1-9
+Added Pin To Net: NetName=GND Pin=Q1-1
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=U1-32
+Added Pin To Net: NetName=GND Pin=U1-44
+Added Pin To Net: NetName=GND Pin=U1-49
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=GND Pin=U2-5
+Added Pin To Net: NetName=GND Pin=U2-7
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=GND Pin=Y1-4
+Added Net: Name=GND
+Added Pin To Net: NetName=I2C_SCL Pin=R3-2
+Added Pin To Net: NetName=I2C_SCL Pin=U1-6
+Added Pin To Net: NetName=I2C_SCL Pin=U2-4
+Added Net: Name=I2C_SCL
+Added Pin To Net: NetName=I2C_SDA Pin=R2-2
+Added Pin To Net: NetName=I2C_SDA Pin=U1-2
+Added Pin To Net: NetName=I2C_SDA Pin=U1-5
+Added Pin To Net: NetName=I2C_SDA Pin=U2-3
+Added Pin To Net: NetName=I2C_SDA Pin=Y2-2
+Added Net: Name=I2C_SDA
+Added Pin To Net: NetName=LED_STAT Pin=R4-1
+Added Pin To Net: NetName=LED_STAT Pin=U1-7
+Added Net: Name=LED_STAT
+Added Pin To Net: NetName=NetBT1_1 Pin=BT1-1
+Added Pin To Net: NetName=NetBT1_1 Pin=BT1-1
+Added Pin To Net: NetName=NetBT1_1 Pin=Q1-3
+Added Net: Name=NetBT1_1
+Added Pin To Net: NetName=NetC10_1 Pin=C10-1
+Added Pin To Net: NetName=NetC10_1 Pin=L2-2
+Added Pin To Net: NetName=NetC10_1 Pin=L3-1
+Added Net: Name=NetC10_1
+Added Pin To Net: NetName=NetC11_1 Pin=C11-1
+Added Pin To Net: NetName=NetC11_1 Pin=L3-2
+Added Pin To Net: NetName=NetC11_1 Pin=L4-1
+Added Net: Name=NetC11_1
+Added Pin To Net: NetName=NetC_M2_1 Pin=C_M2-1
+Added Pin To Net: NetName=NetC_M2_1 Pin=E1-1
+Added Pin To Net: NetName=NetC_M2_1 Pin=L_M1-2
+Added Net: Name=NetC_M2_1
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=R4-2
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetL2_1 Pin=L2-1
+Added Pin To Net: NetName=NetL2_1 Pin=U1-31
+Added Net: Name=NetL2_1
+Added Pin To Net: NetName=NetU1_1 Pin=U1-1
+Added Pin To Net: NetName=NetU1_1 Pin=Y2-1
+Added Net: Name=NetU1_1
+Added Pin To Net: NetName=nRESET_MCU Pin=C13-1
+Added Pin To Net: NetName=nRESET_MCU Pin=R1-2
+Added Pin To Net: NetName=nRESET_MCU Pin=U1-30
+Added Net: Name=nRESET_MCU
+Added Pin To Net: NetName=RF_50OHM Pin=C12-1
+Added Pin To Net: NetName=RF_50OHM Pin=C_M1-1
+Added Pin To Net: NetName=RF_50OHM Pin=L4-2
+Added Pin To Net: NetName=RF_50OHM Pin=L_M1-1
+Added Net: Name=RF_50OHM
+Added Pin To Net: NetName=SWD_nRESET Pin=C18-1
+Added Pin To Net: NetName=SWD_nRESET Pin=J1-10
+Added Pin To Net: NetName=SWD_nRESET Pin=R1-1
+Added Pin To Net: NetName=SWD_nRESET Pin=SW1-1
+Added Net: Name=SWD_nRESET
+Added Pin To Net: NetName=SWDCLK Pin=J1-4
+Added Pin To Net: NetName=SWDCLK Pin=U1-26
+Added Net: Name=SWDCLK
+Added Pin To Net: NetName=SWDIO Pin=J1-2
+Added Pin To Net: NetName=SWDIO Pin=U1-25
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=VDD Pin=C1-1
+Added Pin To Net: NetName=VDD Pin=C2-1
+Added Pin To Net: NetName=VDD Pin=C3-1
+Added Pin To Net: NetName=VDD Pin=C4-1
+Added Pin To Net: NetName=VDD Pin=C5-1
+Added Pin To Net: NetName=VDD Pin=C14-1
+Added Pin To Net: NetName=VDD Pin=C15-1
+Added Pin To Net: NetName=VDD Pin=C16-1
+Added Pin To Net: NetName=VDD Pin=C17-1
+Added Pin To Net: NetName=VDD Pin=J1-1
+Added Pin To Net: NetName=VDD Pin=Q1-2
+Added Pin To Net: NetName=VDD Pin=R2-1
+Added Pin To Net: NetName=VDD Pin=R3-1
+Added Pin To Net: NetName=VDD Pin=U1-10
+Added Pin To Net: NetName=VDD Pin=U1-22
+Added Pin To Net: NetName=VDD Pin=U1-36
+Added Pin To Net: NetName=VDD Pin=U1-47
+Added Pin To Net: NetName=VDD Pin=U1-48
+Added Pin To Net: NetName=VDD Pin=U2-2
+Added Pin To Net: NetName=VDD Pin=U2-6
+Added Pin To Net: NetName=VDD Pin=U2-8
+Added Net: Name=VDD
+Added Pin To Net: NetName=XC1 Pin=U1-34
+Added Pin To Net: NetName=XC1 Pin=Y1-1
+Added Net: Name=XC1
+Added Pin To Net: NetName=XC2 Pin=U1-35
+Added Pin To Net: NetName=XC2 Pin=Y1-3
+Added Net: Name=XC2
+Added Class: Name=nRF54L15_BLE_Node
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1

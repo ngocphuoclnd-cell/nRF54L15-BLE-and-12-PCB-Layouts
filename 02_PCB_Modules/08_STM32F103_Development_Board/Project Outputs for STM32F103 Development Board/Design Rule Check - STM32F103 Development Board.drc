@@ -1,0 +1,84 @@
+Protel Design System Design Rule Check
+PCB File : D:\Altium26\12Layout_PCB\STM32F103 Development Board\STM32F103 Development Board.PcbDoc
+Date     : 11/27/2026
+Time     : 9:15:54 PM
+
+WARNING: Drilled SMT Pads found
+   Pad D1-1(413.386mil,1410.433mil) on Top Layer
+   Pad D1-2(413.386mil,1487.205mil) on Top Layer
+   Pad D2-1(724.409mil,369.095mil) on Top Layer
+   Pad D2-2(724.409mil,292.323mil) on Top Layer
+
+Processing Rule : Clearance Constraint (Gap=5.906mil) (InComponent('U1')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
+   Violation between Clearance Constraint: (2.687mil < 7.874mil) Between Pad C11-1(314.961mil,773.465mil) on Top Layer And Track (329mil,795mil)(339mil,805mil) on Top Layer 
+   Violation between Clearance Constraint: (Collision < 7.874mil) Between Pad C11-1(314.961mil,773.465mil) on Top Layer And Via (329mil,795mil) from Top Layer to Bottom Layer 
+Rule Violations :2
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+   Violation between Short-Circuit Constraint: Between Pad C11-1(314.961mil,773.465mil) on Top Layer And Via (329mil,795mil) from Top Layer to Bottom Layer Location : [X = 325.153mil][Y = 786.15mil]
+Rule Violations :1
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Track (353mil,765mil)(353mil,804mil) on Bottom Layer And Via (405mil,725mil) from Top Layer to Bottom Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (613mil,829mil)(621mil,821mil) on Top Layer And Via (663mil,991mil) from Top Layer to Bottom Layer 
+Rule Violations :2
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.874mil) (Max=39.37mil) (Preferred=31.496mil) (InNet('+5V'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=9.843mil) (Preferred=7.874mil) (InNetClass('CRYSTAL'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.874mil) (Max=39.37mil) (Preferred=31.496mil) (InNet('3.3V'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=11.811mil) (Preferred=7.874mil) (InNetClass('GPIO'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.874mil) (Max=39.37mil) (Preferred=31.496mil) (InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5.906mil) (Max=15.748mil) (Preferred=9.843mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=3.937mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=3.937mil) (IsPad and (Not InComponent('J1')) and (Not InComponent('Y2'))),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=5.906mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+   Violation between Net Antennae: Track (337mil,879mil)(337mil,1093mil) on Bottom Layer 
+Rule Violations :1
+
+Processing Rule : Board Clearance Constraint (Gap=0mil) (Not InComponent('J1'))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 6
+Waived Violations : 0
+Time Elapsed        : 00:00:00

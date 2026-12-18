@@ -1,0 +1,499 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 9em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://D:\Users\Public\Documents\Altium\AD26\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">11/28/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">4:08:37 AM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc" class="file"><acronym title="D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc">D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">45</td></tr>
+</table>
+</td>
+</table><a name="IDMPBLLQWXO5KACLATMPUPUJVZFEAPQF5FWWPXGVDCOL3YPDXUFDIL"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDFZPJBWEDAXWOBHH3NGXY4V0COLEMSCMGVSVOKMDIYOPBFQQZXX0O">Clearance Constraint (Gap=19.69mil) (All),(OnLayer('Keep-Out Layer'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDXE4F0WTSRFHBFCFEUKQCRD2AYJYKHAQ4OQPLALKHZLE0C44B2K2J">Clearance Constraint (Gap=7.87mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDZSNWAN1SGZQPMUCXTLW0O0SL0KUB43F1DSU5NTEDYYLFQ2D43AHF">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID0YZ5LZZ3NYLJEEMGOUBZG3BIEFFWFDXH5V33A4NDBTL5OZAWFOYK">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDQGIGQ34G0B0XLZYO4EDQQ35BFGFHA4TAJJH3NBMG2VACBVXTZ2CJ">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDVQUQHHN2HFCLNCXUAUYSONHKFC2T0O3CH4BE2ALUDZGQZ1FH3ZNK">Width Constraint (Min=9.84mil) (Max=39.37mil) (Preferred=31.5mil) (InNet('+5V'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDI1BIJO1ZRO2XN0NKJXTCHBFWKG3EULHFOFFAOYCCFQGIT1J34L3D">Width Constraint (Min=9.84mil) (Max=59.06mil) (Preferred=31.5mil) (InNet('GND'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDNYW2IF2W3EATM5JIG50EOVBCQJOHZSLWAERMPIMBSUPBDOFA2L">Width Constraint (Min=5.9mil) (Max=15.75mil) (Preferred=9.84mil) (Not (InNet('+5V') Or InNet('GND') Or InNetClass('RS485') Or InNetClass('UART')))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDMV1PVESKRNSYDQNVTAYF4EMLXPUAC43AWTHLAIOX1CS0T0I0FPZP">Width Constraint (Min=5.9mil) (Max=15.75mil) (Preferred=9.84mil) (InNetClass('UART'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDYMNIQTDAPHW5HRMTMV3N5CWWSPXWKGUUNT0GAHGO42JUBNRWZ4BG">Width Constraint (Min=5.9mil) (Max=15.75mil) (Preferred=9.84mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID1HJEZA03TE30BV1XTSJSAUA2T22BFC4XDI3KGOUYUYMJ3B4UWM">Width Constraint (Min=7.87mil) (Max=19.69mil) (Preferred=11.81mil) (InNetClass('RS485'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDDN1SE5ILWZ35N5JC0OKXHPR0MC0TSOPWJVELNNCH2KNIJHC0GQRG">Routing Topology Rule(Topology=Shortest) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDGZQN2FY4BSOJJC3DO1BSRO30GME5JBTVZ0CKW5IBRN4A04PENHYD">Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDG2V3CEIYKTP4M1TNSJRH2DMZFDEIJIZHDPNQLAEGUIITS5OHDNSF">Hole Size Constraint (Min=10mil) (Max=150mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDFHE4SCOJNKKBGI5BNQXEPHCXOEEDMK3FNGKAILK1I5MH02FMGP2O">Hole To Hole Clearance (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDWTXYPI20XNLPNO1RQD5E2PICPPOF2M4C0PM4FKG2CLB145FFRQXB">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</a></td>
+<td class="column2">2</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDLMBFTYAUMCKVD004J25MKIS2OPO10D1RR3JBGOFW1NKD4ZZEBJC">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</a></td>
+<td class="column2">33</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDGJZ12SEPXSOUKDOK5Z1J34QPAIGFTLZ2UHZKQBLF5HUCZWK2C42N">Silk to Silk (Clearance=10mil) (All),(All)</a></td>
+<td class="column2">10</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDW34YSPVB3ELVCJB1CXIT4TPNXIVSV1L12TXBFQJ5QQIY4HQJIDVJ">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDS0TF0K5D3SCRJZL1U2JK03K3EE041HAWDOCF0EEFHD24R50HJ5E">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">45</td>
+</tr>
+</table><br><a name="IDWTXYPI20XNLPNO1RQD5E2PICPPOF2M4C0PM4FKG2CLB145FFRQXB"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=805.252mil|Location2.X=816.502mil|Location1.Y=459.375mil|Location2.Y=470.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=805.252mil|Location2.X=816.502mil|Location1.Y=459.375mil|Location2.Y=470.625mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (8.135mil &lt; 10mil) Between Pad D1-3(834.63mil,465mil) on Top Layer And Via (795mil,465mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [8.135mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=774.375mil|Location2.X=785.625mil|Location1.Y=459.375mil|Location2.Y=470.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=774.375mil|Location2.X=785.625mil|Location1.Y=459.375mil|Location2.Y=470.625mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (6.38mil &lt; 10mil) Between Via (765mil,465mil) from Top Layer to Bottom Layer And Via (795mil,465mil) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [6.38mil] / [Bottom Solder] Mask Sliver [6.38mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDLMBFTYAUMCKVD004J25MKIS2OPO10D1RR3JBGOFW1NKD4ZZEBJC"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=591.37mil|Location2.X=602.62mil|Location1.Y=665.5mil|Location2.Y=676.75mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=591.37mil|Location2.X=602.62mil|Location1.Y=665.5mil|Location2.Y=676.75mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.921mil &lt; 10mil) Between Arc (640.158mil,689mil) on Top Overlay And Pad C1-1(616.535mil,689mil) on Top Layer [Top Overlay] to [Top Solder] clearance [7.921mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=697.38mil|Location2.X=708.63mil|Location1.Y=665.5mil|Location2.Y=676.75mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=697.38mil|Location2.X=708.63mil|Location1.Y=665.5mil|Location2.Y=676.75mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.921mil &lt; 10mil) Between Arc (659.842mil,689mil) on Top Overlay And Pad C1-2(683.465mil,689mil) on Top Layer [Top Overlay] to [Top Solder] clearance [7.921mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=591.491mil|Location2.X=602.741mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=591.491mil|Location2.X=602.741mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad C1-1(616.535mil,689mil) on Top Layer And Track (590.945mil,659.472mil)(590.945mil,718.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=697.259mil|Location2.X=708.509mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=697.259mil|Location2.X=708.509mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad C1-2(683.465mil,689mil) on Top Layer And Track (709.055mil,659.472mil)(709.055mil,718.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=225.891mil|Location2.X=237.141mil|Location1.Y=822.847mil|Location2.Y=834.097mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=225.891mil|Location2.X=237.141mil|Location1.Y=822.847mil|Location2.Y=834.097mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.858mil &lt; 10mil) Between Pad C2-1(259.567mil,858mil) on Top Layer And Track (225.118mil,818.63mil)(225.118mil,897.37mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.858mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=277.564mil|Location2.X=288.814mil|Location1.Y=818.91mil|Location2.Y=830.16mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=277.564mil|Location2.X=288.814mil|Location1.Y=818.91mil|Location2.Y=830.16mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.874mil &lt; 10mil) Between Pad C2-1(259.567mil,858mil) on Top Layer And Track (225.118mil,818.63mil)(364.882mil,818.63mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=230.32mil|Location2.X=241.57mil|Location1.Y=885.84mil|Location2.Y=897.09mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=230.32mil|Location2.X=241.57mil|Location1.Y=885.84mil|Location2.Y=897.09mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.874mil &lt; 10mil) Between Pad C2-1(259.567mil,858mil) on Top Layer And Track (225.118mil,897.37mil)(364.882mil,897.37mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=282.485mil|Location2.X=293.735mil|Location1.Y=827.375mil|Location2.Y=838.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=282.485mil|Location2.X=293.735mil|Location1.Y=827.375mil|Location2.Y=838.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.843mil &lt; 10mil) Between Pad C2-1(259.567mil,858mil) on Top Layer And Track (295mil,833mil)(295mil,883mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.843mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=348.43mil|Location2.X=359.68mil|Location1.Y=818.91mil|Location2.Y=830.16mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=348.43mil|Location2.X=359.68mil|Location1.Y=818.91mil|Location2.Y=830.16mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.874mil &lt; 10mil) Between Pad C2-2(330.433mil,858mil) on Top Layer And Track (225.118mil,818.63mil)(364.882mil,818.63mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=301.186mil|Location2.X=312.436mil|Location1.Y=885.84mil|Location2.Y=897.09mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=301.186mil|Location2.X=312.436mil|Location1.Y=885.84mil|Location2.Y=897.09mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.874mil &lt; 10mil) Between Pad C2-2(330.433mil,858mil) on Top Layer And Track (225.118mil,897.37mil)(364.882mil,897.37mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.874mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=296.265mil|Location2.X=307.515mil|Location1.Y=827.375mil|Location2.Y=838.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=296.265mil|Location2.X=307.515mil|Location1.Y=827.375mil|Location2.Y=838.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.842mil &lt; 10mil) Between Pad C2-2(330.433mil,858mil) on Top Layer And Track (295mil,833mil)(295mil,883mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.842mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=352.859mil|Location2.X=364.109mil|Location1.Y=822.847mil|Location2.Y=834.097mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=352.859mil|Location2.X=364.109mil|Location1.Y=822.847mil|Location2.Y=834.097mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.858mil &lt; 10mil) Between Pad C2-2(330.433mil,858mil) on Top Layer And Track (364.882mil,818.63mil)(364.882mil,897.37mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.858mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=618.621mil|Location2.X=629.871mil|Location1.Y=832.375mil|Location2.Y=843.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=618.621mil|Location2.X=629.871mil|Location1.Y=832.375mil|Location2.Y=843.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.492mil &lt; 10mil) Between Pad D2-1(650.614mil,858mil) on Top Layer And Track (619mil,838mil)(619mil,878mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [5.492mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=668.611mil|Location2.X=679.861mil|Location1.Y=823.33mil|Location2.Y=834.58mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=668.611mil|Location2.X=679.861mil|Location1.Y=823.33mil|Location2.Y=834.58mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.91mil &lt; 10mil) Between Pad D2-1(650.614mil,858mil) on Top Layer And Track (629mil,823mil)(759mil,823mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.91mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=668.611mil|Location2.X=679.861mil|Location1.Y=881.42mil|Location2.Y=892.67mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=668.611mil|Location2.X=679.861mil|Location1.Y=881.42mil|Location2.Y=892.67mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.91mil &lt; 10mil) Between Pad D2-1(650.614mil,858mil) on Top Layer And Track (629mil,893mil)(759mil,893mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.91mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=745.383mil|Location2.X=756.633mil|Location1.Y=823.33mil|Location2.Y=834.58mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=745.383mil|Location2.X=756.633mil|Location1.Y=823.33mil|Location2.Y=834.58mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.91mil &lt; 10mil) Between Pad D2-2(727.386mil,858mil) on Top Layer And Track (629mil,823mil)(759mil,823mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.91mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=698.139mil|Location2.X=709.389mil|Location1.Y=881.42mil|Location2.Y=892.67mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=698.139mil|Location2.X=709.389mil|Location1.Y=881.42mil|Location2.Y=892.67mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.91mil &lt; 10mil) Between Pad D2-2(727.386mil,858mil) on Top Layer And Track (629mil,893mil)(759mil,893mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.91mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=748.129mil|Location2.X=759.379mil|Location1.Y=826.784mil|Location2.Y=838.034mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=748.129mil|Location2.X=759.379mil|Location1.Y=826.784mil|Location2.Y=838.034mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (5.492mil &lt; 10mil) Between Pad D2-2(727.386mil,858mil) on Top Layer And Track (759mil,823mil)(759mil,893mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [5.492mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=100.312mil|Location2.X=111.562mil|Location1.Y=250.12mil|Location2.Y=261.37mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=100.312mil|Location2.X=111.562mil|Location1.Y=250.12mil|Location2.Y=261.37mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (9.49mil &lt; 10mil) Between Pad J1-5(102mil,292mil) on Multi-Layer And Track (52mil,247mil)(152mil,247mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [9.49mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=472.666mil|Location2.X=483.916mil|Location1.Y=162.849mil|Location2.Y=174.099mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=472.666mil|Location2.X=483.916mil|Location1.Y=162.849mil|Location2.Y=174.099mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.051mil &lt; 10mil) Between Pad R1-1(497.976mil,130mil) on Top Layer And Track (469mil,175mil)(649mil,175mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.051mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=469.271mil|Location2.X=480.521mil|Location1.Y=89.926mil|Location2.Y=101.176mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=469.271mil|Location2.X=480.521mil|Location1.Y=89.926mil|Location2.Y=101.176mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.791mil &lt; 10mil) Between Pad R1-1(497.976mil,130mil) on Top Layer And Track (469mil,85mil)(469mil,175mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.791mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=512.036mil|Location2.X=523.286mil|Location1.Y=85.901mil|Location2.Y=97.151mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=512.036mil|Location2.X=523.286mil|Location1.Y=85.901mil|Location2.Y=97.151mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.051mil &lt; 10mil) Between Pad R1-1(497.976mil,130mil) on Top Layer And Track (469mil,85mil)(649mil,85mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.051mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=594.714mil|Location2.X=605.964mil|Location1.Y=162.849mil|Location2.Y=174.099mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=594.714mil|Location2.X=605.964mil|Location1.Y=162.849mil|Location2.Y=174.099mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.051mil &lt; 10mil) Between Pad R1-2(620.024mil,130mil) on Top Layer And Track (469mil,175mil)(649mil,175mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.051mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=634.084mil|Location2.X=645.334mil|Location1.Y=85.901mil|Location2.Y=97.151mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=634.084mil|Location2.X=645.334mil|Location1.Y=85.901mil|Location2.Y=97.151mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (8.051mil &lt; 10mil) Between Pad R1-2(620.024mil,130mil) on Top Layer And Track (469mil,85mil)(649mil,85mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [8.051mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.479mil|Location2.X=648.729mil|Location1.Y=89.926mil|Location2.Y=101.176mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.479mil|Location2.X=648.729mil|Location1.Y=89.926mil|Location2.Y=101.176mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (6.791mil &lt; 10mil) Between Pad R1-2(620.024mil,130mil) on Top Layer And Track (649mil,85mil)(649mil,175mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [6.791mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=768.491mil|Location2.X=779.741mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=768.491mil|Location2.X=779.741mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R2-1(793.535mil,689mil) on Top Layer And Track (767.945mil,659.472mil)(767.945mil,718.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=874.259mil|Location2.X=885.509mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=874.259mil|Location2.X=885.509mil|Location1.Y=666.643mil|Location2.Y=677.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R2-2(860.465mil,689mil) on Top Layer And Track (886.055mil,659.472mil)(886.055mil,718.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=650.491mil|Location2.X=661.741mil|Location1.Y=260.643mil|Location2.Y=271.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=650.491mil|Location2.X=661.741mil|Location1.Y=260.643mil|Location2.Y=271.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R3-1(675.535mil,283mil) on Top Layer And Track (649.945mil,253.472mil)(649.945mil,312.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=756.259mil|Location2.X=767.509mil|Location1.Y=260.643mil|Location2.Y=271.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=756.259mil|Location2.X=767.509mil|Location1.Y=260.643mil|Location2.Y=271.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R3-2(742.465mil,283mil) on Top Layer And Track (768.055mil,253.472mil)(768.055mil,312.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=300.643mil|Location2.X=311.893mil|Location1.Y=315.259mil|Location2.Y=326.509mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=300.643mil|Location2.X=311.893mil|Location1.Y=315.259mil|Location2.Y=326.509mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R4-1(323mil,301.465mil) on Top Layer And Track (293.472mil,327.055mil)(352.528mil,327.055mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=334.107mil|Location2.X=345.357mil|Location1.Y=209.491mil|Location2.Y=220.741mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=334.107mil|Location2.X=345.357mil|Location1.Y=209.491mil|Location2.Y=220.741mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R4-2(323mil,234.536mil) on Top Layer And Track (293.472mil,208.945mil)(352.528mil,208.945mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=433.491mil|Location2.X=444.741mil|Location1.Y=835.643mil|Location2.Y=846.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=433.491mil|Location2.X=444.741mil|Location1.Y=835.643mil|Location2.Y=846.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R5-1(458.535mil,858mil) on Top Layer And Track (432.945mil,828.472mil)(432.945mil,887.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=539.259mil|Location2.X=550.509mil|Location1.Y=835.643mil|Location2.Y=846.893mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=539.259mil|Location2.X=550.509mil|Location1.Y=835.643mil|Location2.Y=846.893mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (7.343mil &lt; 10mil) Between Pad R5-2(525.465mil,858mil) on Top Layer And Track (551.055mil,828.472mil)(551.055mil,887.528mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [7.343mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDGJZ12SEPXSOUKDOK5Z1J34QPAIGFTLZ2UHZKQBLF5HUCZWK2C42N"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk to Silk (Clearance=10mil) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=629.373mil|Location2.X=640.623mil|Location1.Y=718.621mil|Location2.Y=729.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=629.373mil|Location2.X=640.623mil|Location1.Y=718.621mil|Location2.Y=729.871mil|Absolute=True">Silk To Silk Clearance Constraint: (6.437mil &lt; 10mil) Between Text "C1" (630mil,730.465mil) on Top Overlay And Track (590.945mil,718.528mil)(709.055mil,718.528mil) on Top Overlay Silk Text to Silk Clearance [6.437mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=279.37mil|Location2.X=290.62mil|Location1.Y=807.968mil|Location2.Y=819.218mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=279.37mil|Location2.X=290.62mil|Location1.Y=807.968mil|Location2.Y=819.218mil|Absolute=True">Silk To Silk Clearance Constraint: (6.136mil &lt; 10mil) Between Text "C2" (270mil,777.535mil) on Top Overlay And Track (225.118mil,818.63mil)(364.882mil,818.63mil) on Top Overlay Silk Text to Silk Clearance [6.136mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=658.375mil|Location2.X=669.625mil|Location1.Y=893.357mil|Location2.Y=904.607mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=658.375mil|Location2.X=669.625mil|Location1.Y=893.357mil|Location2.Y=904.607mil|Absolute=True">Silk To Silk Clearance Constraint: (6.965mil &lt; 10mil) Between Text "D2" (664mil,905.465mil) on Top Overlay And Track (629mil,893mil)(759mil,893mil) on Top Overlay Silk Text to Silk Clearance [6.965mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=812.372mil|Location2.X=823.622mil|Location1.Y=181.607mil|Location2.Y=192.857mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=812.372mil|Location2.X=823.622mil|Location1.Y=181.607mil|Location2.Y=192.857mil|Absolute=True">Silk To Silk Clearance Constraint: (6.465mil &lt; 10mil) Between Text "J3" (808mil,193.465mil) on Top Overlay And Track (735mil,180mil)(935mil,180mil) on Top Overlay Silk Text to Silk Clearance [6.465mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=533.375mil|Location2.X=544.625mil|Location1.Y=175.357mil|Location2.Y=186.607mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=533.375mil|Location2.X=544.625mil|Location1.Y=175.357mil|Location2.Y=186.607mil|Absolute=True">Silk To Silk Clearance Constraint: (6.965mil &lt; 10mil) Between Text "R1" (539mil,187.465mil) on Top Overlay And Track (469mil,175mil)(649mil,175mil) on Top Overlay Silk Text to Silk Clearance [6.965mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=796.375mil|Location2.X=807.625mil|Location1.Y=718.621mil|Location2.Y=729.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=796.375mil|Location2.X=807.625mil|Location1.Y=718.621mil|Location2.Y=729.871mil|Absolute=True">Silk To Silk Clearance Constraint: (6.437mil &lt; 10mil) Between Text "R2" (802mil,730.465mil) on Top Overlay And Track (767.945mil,718.528mil)(886.055mil,718.528mil) on Top Overlay Silk Text to Silk Clearance [6.437mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=678.375mil|Location2.X=689.625mil|Location1.Y=312.621mil|Location2.Y=323.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=678.375mil|Location2.X=689.625mil|Location1.Y=312.621mil|Location2.Y=323.871mil|Absolute=True">Silk To Silk Clearance Constraint: (6.437mil &lt; 10mil) Between Text "R3" (684mil,324.465mil) on Top Overlay And Track (649.945mil,312.528mil)(768.055mil,312.528mil) on Top Overlay Silk Text to Silk Clearance [6.437mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=352.621mil|Location2.X=363.871mil|Location1.Y=247.375mil|Location2.Y=258.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=352.621mil|Location2.X=363.871mil|Location1.Y=247.375mil|Location2.Y=258.625mil|Absolute=True">Silk To Silk Clearance Constraint: (6.437mil &lt; 10mil) Between Text "R4" (364.465mil,253mil) on Top Overlay And Track (352.528mil,208.945mil)(352.528mil,327.055mil) on Top Overlay Silk Text to Silk Clearance [6.437mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=461.375mil|Location2.X=472.625mil|Location1.Y=887.621mil|Location2.Y=898.871mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=461.375mil|Location2.X=472.625mil|Location1.Y=887.621mil|Location2.Y=898.871mil|Absolute=True">Silk To Silk Clearance Constraint: (6.437mil &lt; 10mil) Between Text "R5" (467mil,899.465mil) on Top Overlay And Track (432.945mil,887.528mil)(551.055mil,887.528mil) on Top Overlay Silk Text to Silk Clearance [6.437mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1038.362mil|Location2.X=1049.612mil|Location1.Y=800.125mil|Location2.Y=811.375mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Module RS485\Module RS485.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1038.362mil|Location2.X=1049.612mil|Location1.Y=800.125mil|Location2.Y=811.375mil|Absolute=True">Silk To Silk Clearance Constraint: (7.5mil &lt; 10mil) Between Text "RS485" (1005mil,812mil) on Top Overlay And Track (1027mil,797mil)(1057mil,797mil) on Top Overlay Silk Text to Silk Clearance [7.5mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

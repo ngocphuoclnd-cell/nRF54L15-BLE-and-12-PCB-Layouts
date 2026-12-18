@@ -1,0 +1,401 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 9em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://D:\Users\Public\Documents\Altium\AD26\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">11/27/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">11:12:24 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc" class="file"><acronym title="D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc">D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">7</td></tr>
+</table>
+</td>
+</table><a name="ID52XZRUDTXAWEKMLGKDC3BOVUSKJXKMXW5IGA1BG4BM5LGOXCBR3M"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDELLOQRYPJTNXEVFDZRK34RPKJGCP1Q3OCL5CE2JYUSWEBWOG4JTC">Clearance Constraint (Gap=4.724mil) (InComponent('U1')),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDEE0FJINURFA3I0JYCQMKC2D1AJJ2Y2MX3ZIRAJPLRBE1EP3DGRGF">Clearance Constraint (Gap=5mil) (InComponent('J1')),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDSMO2AENVXOJSCNRHDESEMOX5MNH5XVAHPYJOEFMGNMAM0WWRJT1B">Clearance Constraint (Gap=7.874mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDSIAGQQUU45R3F0RQMYYLXVHWNOOXOPZDPK25HREOH2QZQPYAMR5H">Clearance Constraint (Gap=5.906mil) (InNetClass('ETH_DIFF')),(InNetClass('ETH_DIFF'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDMVIFIL2AGRSMGQA4SNEIRAJC20IGYVMZWDN0DPUXXK2H5YGQWHE">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDDI0VXSR45ZRAI42FYG3M4X4ZSK5JORQHTGLFZ0DUNOLV3PVRXSLP">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDAO4WLAAAMZZKPZM4NXIMUOM5PE20BCZJM0SJ5WCHKLYVPNBAXOEB">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDRKMT524SC5VQM0E3ZX5HAGSPDGR2YRI5JSVUIPAE14MEPM4KDEH">Width Constraint (Min=3.937mil) (Max=9.843mil) (Preferred=5.906mil) (InNetClass('CRYSTAL'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDFBNBVTNDFKO4IMFA3SQTOCYNTLKHARGTPU3M2ROW3RZ2LVRX0FOL">Width Constraint (Min=3.937mil) (Max=15.748mil) (Preferred=7.874mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID5BIND1CTCQXMG4FONZOX4ON4SBYU4WHEYGXSOYHIS2GUHNINXLZL">Width Constraint (Min=3.937mil) (Max=15.748mil) (Preferred=7.874mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDUDLPMQFZIH3ABA2A5EPHDIJKDNA1GHLCS1ASBYP0JGQA4AJUM4DH">Width Constraint (Min=5.906mil) (Max=39.37mil) (Preferred=23.622mil) (InNetClass('POWER_3V3'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDILSRWR0P2DDVMDQKSZF0XQDUZGEA5QSOFMZPQVOAT2WJXMGNIJLL">Width Constraint (Min=7.874mil) (Max=47.244mil) (Preferred=31.496mil) (InNetClass('POWER_5V'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDVPSOHZGYDX4YCXONESK15C3VJO5GFAUWLRLD1GJY1EVRBHXJVZ4F">Width Constraint (Min=5.906mil) (Max=9.843mil) (Preferred=7.48mil) (InNetClass('ETH_DIFF'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDVDMMXAQ3RHX4LOFEWIQJBAJOXD2PGF2RYC2KWKJVAPMFPSEEVMGJ">Width Constraint (Min=5.906mil) (Max=47.244mil) (Preferred=15.748mil) (InNetClass('GND_NETS'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID0Y2ES2KZE5WAPSDJI1VHCFG2PVXAD1RV1Q2REHKKK4EXRN0Q5NM">Width Constraint (Min=5.906mil) (Max=15.748mil) (Preferred=9.843mil) (InNetClass('SPI_BUS'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID2FDCCEIQFWSVDE5Z4EAM3N1IHMYG1SADWC5L4YMFCJ0PEUMMFKOL">Width Constraint (Min=5.906mil) (Max=31.496mil) (Preferred=15.748mil) (InNetClass('POWER_1V8'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDQFTWPLIO4XL0E2L0BXECXVGP3MGIV0ZMBHJ1JXPYEUBJIWOGOGWN">Routing Topology Rule(Topology=Shortest) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID4Z1D2R2OUDBALGPIRP4BZQH0PLDZWF1VU30KMWJH3YILOVN5JZRM">Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDZN0AA4BRMXLZHSHLYP1P3K5NJ0H3JGG0T3R44GAT5KWC3GK2LIK">Hole Size Constraint (Min=8mil) (Max=160mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDUIQ32H35SMTVJXYFP3GAEL5YPB5FIU1Q045PYWEUXDSIUJUZ2JXO">Hole To Hole Clearance (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDZV442UWHJOKBD4QZCZI3AWLNNGZ1MORZNI3GYNFQEXVMER2XIDO">Minimum Solder Mask Sliver (Gap=3mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDZQBJBL5FFHBOC01AKOIAGG0AUOPCLXJLEIXF0INOJZHTJQF3AXTG">Silk To Solder Mask (Clearance=4mil) (IsPad),(All)</a></td>
+<td class="column2">7</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDCTGWXZGMKSC5LD035NROHEDZJLQB24SKGUOE5WNNVIZ5N2LOJRGC">Silk to Silk (Clearance=3mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDJ5KP323NXNPTPBEODPFZZLONGNNP5DTZEDTUXYOCY5DIFEXLUGAK">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDH0BXAZ34AIX1JAKNPX1ATH1Z0NEROMBV0GEHXYOFHM5L2EBU1H1B">Board Clearance Constraint (Gap=0mil) (Not (InComponent('J1') Or InComponent('J2')))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDM1EAZW2NQAIUP3XDMUDU04FZDPRM0RF02CVKGRKBRLK4BACTHWIP">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">7</td>
+</tr>
+</table><br><a name="IDZQBJBL5FFHBOC01AKOIAGG0AUOPCLXJLEIXF0INOJZHTJQF3AXTG"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=4mil) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=324.781mil|Location2.X=330.031mil|Location1.Y=1336.112mil|Location2.Y=1341.362mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=324.781mil|Location2.X=330.031mil|Location1.Y=1336.112mil|Location2.Y=1341.362mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.677mil &lt; 4mil) Between Pad J1-6(370.083mil,1370.233mil) on Top Layer And Track (322.13mil,1332.32mil)(322.13mil,1427.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.677mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=408.796mil|Location2.X=414.046mil|Location1.Y=1334.872mil|Location2.Y=1340.122mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=408.796mil|Location2.X=414.046mil|Location1.Y=1334.872mil|Location2.Y=1340.122mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.48mil &lt; 4mil) Between Pad J1-6(370.083mil,1370.233mil) on Top Layer And Track (322.13mil,1332.32mil)(422.13mil,1332.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.48mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=319.505mil|Location2.X=324.755mil|Location1.Y=1429.537mil|Location2.Y=1434.787mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=319.505mil|Location2.X=324.755mil|Location1.Y=1429.537mil|Location2.Y=1434.787mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (1.811mil &lt; 4mil) Between Pad J1-7(334.65mil,1470.47mil) on Top Layer And Track (322.13mil,1332.32mil)(322.13mil,1427.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [1.811mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=319.505mil|Location2.X=324.755mil|Location1.Y=1506.644mil|Location2.Y=1511.894mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=319.505mil|Location2.X=324.755mil|Location1.Y=1506.644mil|Location2.Y=1511.894mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.795mil &lt; 4mil) Between Pad J1-7(334.65mil,1470.47mil) on Top Layer And Track (322.13mil,1514.603mil)(322.13mil,1557.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.795mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=652.891mil|Location2.X=658.141mil|Location1.Y=1334.793mil|Location2.Y=1340.043mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=652.891mil|Location2.X=658.141mil|Location1.Y=1334.793mil|Location2.Y=1340.043mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.323mil &lt; 4mil) Between Pad J1-8(614.177mil,1370.076mil) on Top Layer And Track (562.13mil,1332.32mil)(662.13mil,1332.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.323mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=654.229mil|Location2.X=659.479mil|Location1.Y=1335.955mil|Location2.Y=1341.205mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=654.229mil|Location2.X=659.479mil|Location1.Y=1335.955mil|Location2.Y=1341.205mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.677mil &lt; 4mil) Between Pad J1-8(614.177mil,1370.076mil) on Top Layer And Track (662.13mil,1332.32mil)(662.13mil,1423.934mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.677mil]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=659.505mil|Location2.X=664.755mil|Location1.Y=1506.644mil|Location2.Y=1511.894mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\Altium26\12Layout_PCB\Ethernet Controller Board\Ethernet Controller Board.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=659.505mil|Location2.X=664.755mil|Location1.Y=1506.644mil|Location2.Y=1511.894mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (2.795mil &lt; 4mil) Between Pad J1-9(649.61mil,1470.47mil) on Top Layer And Track (662.13mil,1514.603mil)(662.13mil,1557.32mil) on Top Overlay [Top Overlay] to [Top Solder] clearance [2.795mil]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>
